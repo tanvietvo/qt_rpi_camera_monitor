@@ -1,0 +1,30 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 20,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "desktop-qt6",
+      "displayName": "Desktop Qt 6",
+      "generator": "Unix Makefiles",
+      "binaryDir": "${sourceDir}/build",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_PREFIX_PATH": "$env{HOME}/Qt/6.10.2/gcc_64"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "desktop-qt6",
+      "configurePreset": "desktop-qt6",
+      "jobs": 4,
+      "environment": {
+        "QTFRAMEWORK_BYPASS_LICENSE_CHECK": "1"
+      }
+    }
+  ]
+}

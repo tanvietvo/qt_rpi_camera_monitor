@@ -1,0 +1,22 @@
+# Camera Monitor Project Rules
+
+## Tech Stack
+- Framework: Qt 6.x (C++ & QML)
+- Build System: CMake
+- OS: Linux (Linux Mint 22.3)
+- Camera Library: OpenCV or GStreamer
+
+## Coding Standards
+- C++: Use Modern C++ (C++17 or 20). Prefer smart pointers (std::unique_ptr, std::shared_ptr).
+- QML: Follow Google's QML style guide. Use PascalCase for Component files, camelCase for id and properties.
+- Architecture: Strictly separate Logic (C++) and UI (QML). Logic must be in C++ classes inheriting from QObject.
+
+## Naming Conventions
+- C++ Classes: PascalCase (e.g., CameraManager)
+- C++ Methods: camelCase (e.g., startStreaming())
+- QML Signals: on[SignalName] (e.g., onFrameReady)
+
+## Instructions for AI
+- Always check if a C++ class needs to be registered to QML before writing the implementation.
+- Avoid using 'var' in QML unless absolutely necessary; use explicit types (int, string, bool, list).
+- Comments should be concise and explain the "Why", not the "What".
